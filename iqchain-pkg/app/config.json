@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "iqchain",
+    "iqchain-tunnel"
+  ],
+  "files": [
+    "iqchain.py",
+    "iqchain-tunnel.py"
+  ]
+}
